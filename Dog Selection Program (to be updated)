@@ -1,0 +1,14 @@
+""" Recreating a Dog Selection Program
+    Using the IF statement"""
+
+DogBreed = input("What Dog Breed would you like?")
+if DogBreed == "Dobermann":
+            print("Are you a taxcollector by any chance?")
+elif DogBreed == "Rottweiler":
+                 print("Someone has good taste's in dogs")
+elif DogBreed == "Bull Mastiff":
+                 print("This is a huge dog for an even huger tasks")
+elif DogBreed == " Cane Corso":
+                 print("Argentian blood flows through the veins of this one.")
+elif DogBreed == "German Sherperd":
+                 print("You're Old School when it comes to dogs, i like that.")
